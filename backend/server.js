@@ -19,3 +19,7 @@ app.use("/api/auth", authRoutes);
 app.use("/api/profile", profileRoutes);
 
 app.listen(5000, () => console.log(`Server running on port 5000`));
+
+app.use(cors({
+  origin: "https://your-frontend-name.vercel.app" // Unga Vercel link inga varanum
+}));
